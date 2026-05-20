@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&family=Sansation:wght@400;700&display=swap');
+
+* {
+    font-family: "Cal Sans", sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+}
+
+/* NAVBAR */
+
+.logonavbar {
+    width: 4%;
+}
+
+.navbar {
+    background: linear-gradient(135deg,
+            rgba(11, 29, 81, 0.95),
+            rgba(255, 140, 0, 0.75));
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: 2s;
+}
+
+.btn-login {
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: none;
+}
+
+.nav-link:hover {
+    color: rgba(11, 29, 81, 0.95) !important;
+    transform: scale(1.2);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+    background-color: rgb(255, 240, 222);
+    background:
+        radial-gradient(circle at center,
+            rgb(255, 240, 222, 0.87),
+            rgba(255, 240, 222, 0.87)),
+        url('/public/images/ChatGPT\ Image\ 14\ de\ mai.\ de\ 2026\,\ 20_04_45.png');
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+    color: #0b1d51f2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn-main {
+    background: linear-gradient(135deg,
+            rgba(255, 140, 0, 0.85),
+            rgba(11, 29, 81, 0.95));
+
+    color: white;
+    padding: 14px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    opacity: 0.9;
+    color: white;
+}
+
+.btn-outline-custom {
+    /* background-color: aqua; */
+    border: 2px solid rgba(11, 29, 81, 0.95);
+    color: rgba(11, 29, 81, 0.95);
+    padding: 14px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-outline-custom:hover {
+    background: rgba(11, 29, 81, 0.95);
+    cursor: pointer;
+    color: white;
+}
+
+/* .hero img{
+            width: 100%;
+            max-width: 500px;
+        } */
+
+/* .col-lg-6{
+            background-color: bisque;
+        } */
+
+.meninahome {
+    /* background-color: aqua; */
+    width: 210%;
+    max-width: none;
+    transform: translateX(-350px);
+    position: relative;
+    z-index: 10;
+}
+
+.hero .col-lg-6:first-child {
+    position: relative;
+    z-index: 20;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+/* FEATURES */
+
+.py-5 {
+    /* background-color: rgba(23, 38, 83, 0.95); */
+    background:
+        radial-gradient(circle at center,
+            rgba(255, 140, 0, 0.644),
+            rgba(11, 29, 81, 0.95)),
+        url('/public/images/classroom-desk-with-books-pencils.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    color: rgba(255, 255, 255, 0.95);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title p {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.card-custom {
+    font-family: "Cal Sans", sans-serif;
+    border: none;
+    border-radius: 18px;
+    padding: 20px;
+    transition: 0.3s;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-custom:hover {
+    transform: translateY(-10px);
+    cursor: pointer;
+}
+
+.card-custom h4 {
+    font-family: "Cal Sans", sans-serif;
+    color: rgba(11, 29, 81, 0.95);
+    margin-bottom: 15px;
+}
+
+.card-custom p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* INFO */
+
+.info-section {
+    padding: 100px 0;
+    background-color: rgb(255, 241, 216);
+    /* background-color: rgba(253, 157, 40, 0.85); */
+}
+
+.info-section h2 {
+    color: rgba(11, 29, 81, 0.95);
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.info-section p {
+    color: #555;
+    line-height: 1.9;
+}
+
+.info-section img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* CONTACT */
+
+.contact {
+    position: relative;
+    overflow: hidden;
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at center,
+            rgba(255, 140, 0, 0.411),
+            rgba(11, 29, 81, 0.95)),
+        url('/public/images/siblings-playing-with-brain-teaser-toys.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px);
+    transform: scale(1.05);
+    z-index: 0;
+}
+
+.contact .container {
+    position: relative;
+    z-index: 1;
+}
+
+.container h2,
+p {
+    font-family: "Cal Sans", sans-serif;
+}
+
+/* FOOTER */
+
+footer {
+    font-family: "Cal Sans", sans-serif;
+    background: rgb(6, 18, 53);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 991px) {
+
+    .hero {
+        text-align: center;
+        padding-top: 140px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-buttons {
+        margin-bottom: 40px;
+    }
+
+    .info-section {
+        text-align: center;
+    }
+
+    .info-image {
+        margin-bottom: 30px;
+    }
+}
+
+/* From Uiverse.io by adamgiebl */
+.cssbuttons-io-button {
+    background: rgba(255, 140, 0, 0.75);
+    color: white;
+    font-family: inherit;
+    padding: 14px 70px;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 0.9em;
+    border: none;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    box-shadow: inset 0 0 1.6em -0.6em #0b1d51c4;
+    ;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.cssbuttons-io-button .icon {
+    background: rgb(255, 240, 222);
+    margin-left: 1em;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.8em;
+    width: 2.8em;
+    border-radius: 0.7em;
+    /* box-shadow: 0.1em 0.1em 0.6em 0.2em #0b1d51f2;; */
+    right: 0.3em;
+    transition: all 0.3s;
+}
+
+.cssbuttons-io-button:hover .icon {
+    width: calc(100% - 0.6em);
+}
+
+.cssbuttons-io-button .icon svg {
+    width: 1.1em;
+    transition: transform 0.3s;
+    color: rgba(255, 140, 0, 0.75);
+}
+
+.cssbuttons-io-button:hover .icon svg {
+    transform: translateX(0.1em);
+}
+
+.cssbuttons-io-button:active .icon {
+    transform: scale(0.95);
+}

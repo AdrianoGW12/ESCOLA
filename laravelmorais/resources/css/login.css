@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&family=Sansation:wght@400;700&display=swap');
+
+* {
+    font-family: "Cal Sans", sans-serif;
+}
+
+html,
+body {
+    background: #f5f7fb;
+    height: 100%;
+    margin: 0;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(11, 29, 81, 0.88), rgba(255, 140, 0, 0.75)),
+        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1400&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.logonavbar {
+    width: 4%;
+}
+
+.navbar {
+    background: linear-gradient(135deg,
+            rgba(11, 29, 81, 0.95),
+            rgba(255, 140, 0, 0.75));
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: 0.5s;
+}
+
+.btn-login {
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: none;
+}
+
+.nav-link:hover {
+    color: rgba(11, 29, 81, 0.95) !important;
+    transform: scale(1.2);
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 1100px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    /* margin-top: auto;
+    margin-bottom: auto; */
+}
+
+.left-side {
+    background: linear-gradient(135deg,
+            rgba(255, 140, 0, 0.9),
+            rgba(11, 29, 81, 0.9)), url('/public/images/father-coloring-with-his-cute-son.jpg');
+    background-size: cover;
+    color: white;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.left-side h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.left-side p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.right-side {
+    padding: 50px 40px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    color: #0b1d51;
+    flex: 1;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    background: #f1f1f1;
+    transition: 0.3s;
+}
+
+.tab-btn.active {
+    background: #ff8c00;
+    color: white;
+}
+
+.form-control {
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-auth {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #ff8c00;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-auth:hover {
+    background: #e57d00;
+}
+
+.form-title {
+    color: #0b1d51;
+    margin-bottom: 25px;
+}
+
+.extra-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.extra-link a {
+    text-decoration: none;
+    color: #0b1d51;
+}
+
+footer {
+    font-family: "Cal Sans", sans-serif;
+    background: rgb(6, 18, 53);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
+
+@media(max-width: 991px) {
+
+    .left-side {
+        text-align: center;
+        padding: 40px 30px;
+    }
+
+    .left-side h1 {
+        font-size: 2.2rem;
+    }
+
+}
